@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — The Bench</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f9fafb;
+      color: #1f2937;
+      line-height: 1.7;
+      padding: 0 1rem 3rem;
+    }
+    header {
+      background: #166534;
+      color: #fff;
+      padding: 2rem 1.5rem 1.5rem;
+      margin: 0 -1rem 2rem;
+    }
+    header h1 { font-size: 1.6rem; font-weight: 700; margin-bottom: 0.25rem; }
+    header p  { font-size: 0.9rem; opacity: 0.8; }
+    main { max-width: 680px; margin: 0 auto; }
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: #166534;
+      margin: 2rem 0 0.5rem;
+      padding-bottom: 0.25rem;
+      border-bottom: 2px solid #dcfce7;
+    }
+    p   { margin-bottom: 0.75rem; }
+    ul  { margin: 0.5rem 0 0.75rem 1.5rem; }
+    li  { margin-bottom: 0.4rem; }
+    .callout {
+      background: #f0fdf4;
+      border-left: 4px solid #16a34a;
+      padding: 0.8rem 1rem;
+      margin: 1.5rem 0;
+      border-radius: 0 6px 6px 0;
+      font-size: 0.95rem;
+    }
+    .callout strong { color: #15803d; }
+    a { color: #16a34a; }
+    footer {
+      margin-top: 3rem;
+      font-size: 0.8rem;
+      color: #6b7280;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Bench — Privacy Policy</h1>
+    <p>Last updated: July 4, 2026</p>
+  </header>
+  <main>
+    <div class="callout">
+      <strong>The short version:</strong> The Bench stores all your data on <em>your</em> device.
+      We collect nothing. We have no servers, no analytics, and no advertising.
+    </div>
+
+    <h2>What data The Bench stores</h2>
+    <p>The Bench is an offline-first plant and nursery management app. All data you create —
+    plant records, watering logs, photos, notes, tasks, and worm-bin entries — is stored
+    locally on your iPhone or iPad using the device's built-in SQLite database and the
+    iOS file system.</p>
+    <ul>
+      <li><strong>Plant &amp; care data</strong> — stored in a local SQLite database on your device.</li>
+      <li><strong>Photos</strong> — stored in the app's private container on your device, in
+          the same layout as the original server-based version. They are <em>not</em> saved
+          to your Camera Roll unless you choose to do so.</li>
+      <li><strong>Anthropic API key</strong> (optional) — if you enter an API key to enable AI
+          features, it is stored in the iOS Keychain. It is encrypted at rest, never included
+          in iCloud backups, and never transmitted to anyone except Anthropic's servers when
+          you explicitly trigger an AI feature.</li>
+      <li><strong>Self-hosted server URL</strong> (optional) — if you configure The Bench to
+          connect to your own Mac or server on your local network, that URL is stored locally
+          on your device and used only to connect to your own server.</li>
+    </ul>
+
+    <h2>What data leaves your device</h2>
+    <p>By default, <strong>no data leaves your device</strong>. The app works entirely offline.</p>
+    <p>Two optional, user-initiated flows send data off-device:</p>
+    <ul>
+      <li><strong>AI features (optional, BYOK):</strong> When you tap an AI action — such as
+          plant identification, health checkup, valuation, or pest diagnosis — the relevant
+          photo and/or plant metadata are sent directly to
+          <a href="https://www.anthropic.com" target="_blank" rel="noopener">Anthropic's API</a>
+          using <em>your own API key</em>. This happens only when you explicitly press an
+          AI button. Anthropic's data handling is governed by
+          <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>.
+          The Bench developer never receives or stores this data.</li>
+      <li><strong>Self-hosted server (optional):</strong> If you configure a server URL for
+          your own Mac mini or home server, the app syncs with <em>your own server only</em>.
+          No third-party cloud service is involved.</li>
+    </ul>
+
+    <h2>Analytics &amp; tracking</h2>
+    <p>The Bench contains <strong>no analytics, no crash reporting, no advertising SDKs, and
+    no third-party tracking</strong> of any kind. We do not use Firebase, Mixpanel, Amplitude,
+    or any similar service.</p>
+
+    <h2>iCloud &amp; device backups</h2>
+    <p>The app's database and photos are stored in a location that participates in standard
+    iOS backups (iCloud Backup and iTunes/Finder local backups). This means your plant data
+    is automatically backed up alongside the rest of your device data. Your Anthropic API key
+    is explicitly <em>excluded</em> from backups (stored in the Keychain with the
+    non-migratable flag).</p>
+
+    <h2>Children</h2>
+    <p>The Bench is rated 4+ on the App Store. It does not knowingly collect any data from
+    anyone, including children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If a future update changes how data is handled, this page will be updated and the date
+    above will reflect the change. Material changes will also be noted in the App Store release
+    notes.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Email <a href="mailto:setheggerrocks@gmail.com">setheggerrocks@gmail.com</a>.</p>
+  </main>
+  <footer>
+    <p>© 2026 Seth Egger · The Bench is a personal project.</p>
+  </footer>
+</body>
+</html>
